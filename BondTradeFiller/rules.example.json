@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "系列A示例规则",
+    "Pattern": "系列A",
+    "MatchType": "contains",
+    "TargetSheet": "系列A汇总表",
+    "HasYield": true,
+    "Priority": 10
+  },
+  {
+    "Name": "日日盈示例规则",
+    "Pattern": "日日盈示例",
+    "MatchType": "contains",
+    "TargetSheet": "日日盈示例汇总表",
+    "HasYield": true,
+    "Priority": 20
+  },
+  {
+    "Name": "策略A示例规则",
+    "Pattern": "策略A",
+    "MatchType": "contains",
+    "TargetSheet": "策略A汇总表",
+    "HasYield": false,
+    "Priority": 30
+  }
+]

@@ -1,0 +1,42 @@
+# Excel / Office workbooks (never commit real trading data)
+*.xlsx
+*.xlsm
+*.xls
+*.xlsb
+~$*
+
+# Build artifacts & binaries
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+*.spec
+bin/
+obj/
+build/
+dist/
+release/
+
+# Python virtual envs & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime / local rule configs
+rules.json
+settings.txt
+config.txt
+daily_clear.txt
+
+# Generated reports & logs
+汇总表核对报告_*.html
+*.log
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
